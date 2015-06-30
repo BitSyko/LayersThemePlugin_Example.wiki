@@ -1,7 +1,7 @@
 ##The heroimage isn´t displayed:
 Make sure that the package name of your app is the same in the
 Project Structure (ex. Java/com/Schnettler/exampleUI), the android manifest (packageName, 3rd line, ex. com.schnettler.exampleUI) and in the build.gradle (ApplicationId, line 8, ex: com.schnettler.exampleUI)
-![](http://i.imgur.com/wSECENQ.png)
+![](http://i.imgur.com/wSECENQ.png) *right click and open th images in a new tab to get a bigger version of them.
 
 ##My overlays don’t get installed:
 ### **a) Make sure that the naming of the zip files and the Overlay apk´s is correct.<br/>**
