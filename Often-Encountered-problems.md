@@ -5,9 +5,9 @@ Project Structure (ex. Java/com/Schnettler/exampleUI), the android manifest (pac
 
 ##My overlays don’t get installed:
 ### **a) Make sure that the naming of the zip files and the Overlay apk´s is correct.<br/>**
-Zips: ThemeName_General.zip, (ThemeName_AColor.zip)<br/>
+**Zips: ThemeName_General.zip, (ThemeName_AColor.zip)<br/>**
 ![](http://i.imgur.com/GiUxwpn.png)
-Apk´s: ThemeName_AppWhichGotOverlayed<br/>
+**Apk´s: ThemeName_AppWhichGotOverlayed<br/>**
 Be aware: The ThemeName has to be exactly the same like the one defined in the Layers Strings (LayersName) only without spaces<br/>
 ![](http://i.imgur.com/BOFK4R2.png)
 Example: The theme is named HeX <br/>
