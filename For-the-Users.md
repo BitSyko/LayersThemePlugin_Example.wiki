@@ -1,4 +1,4 @@
-Get in touch with Plugin Themes 2 | For the Users
+# **Get in touch with Plugin Themes 2 | For the Users**
 
 I: What are plugin themes?
 
