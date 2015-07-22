@@ -1,3 +1,4 @@
+## Make a Plugin Overlay: Plugin Version 1.1 (22.07.15)
 ### Get Android Studio
 * Download Android Studio and the Android SDK from: https://developer.android.com/sdk/index.html
 * Install Android Studio
@@ -58,3 +59,43 @@
     * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
     * OverlayedAppNameWithoutSpaces: The app Overlayed by the Overlay, without spaces (it has to be somewhere defined in the strings.xml file too)
     * Example: HeX_PlayStore.apk
+
+* **How to name the zip´s**
+  * **Only normla Overlays:**
+     * Generate a zip and name it **ThemeName_General.zip**
+     * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
+     * Example: HeX_General.zip
+     * put the Overlay apk´s inside it
+  * **Only style specific Overlays:**
+     * Generate multiple zips named like **ThemeName_Style.zip**.
+     * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
+     * Style: One of the styles defined in the strings.xml
+     * Example: HeX_Green.zip, HeX_Transparent.zip,...
+     * put the Overlays in the respective zip file.
+  * **Normal and Style Specific Overlays:**
+     * Generate a zip named **ThemeName_General.zip** and a **ThemeName_Style.zip** for each Style mentioned in the strings.xml
+
+### Change the package Name of your Project
+
+* **1. Change Package Name in the project structure:**
+  * Look at the **project panel** in android studio (the one on the left). 
+  * In the top right corner you will see a little **gear icon**. 
+  * Click on it.
+  * in the dialog which opens click on **Compact Empty Middle Packages**.
+  * Select the **schnettler folder** (in JAVA/com/ and rightclick it. 
+  * Choose **refactor** and then **rename**.
+  * A warning window will pop up. Just click on **Rename package**.
+  * Enter the desired first part of your package name and click refactor.
+  * At the bottom of the screen a refactoring preview will appear. Just click on **DO REFACTOR** at the left corner. <br/> <br/>
+  * Do the same with the exampleUi folder, name it like your desired second part of the packagename 
+
+* **2. Change package Name in the build.gradle file**
+  * Open the build.gradle file
+  * change the **applicationId** according to your package name (line 8.)
+
+### You are ready. Build and sign your project
+
+###Encountered any problems?
+
+* Have a look at the often encountered problems part of this wiki
+* message me on Hangouts and i will try to help you
