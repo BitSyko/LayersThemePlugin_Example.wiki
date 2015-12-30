@@ -61,7 +61,7 @@
     * Example: HeX_PlayStore.apk
 
 * **How to name the zip´s**
-  * **Only normla Overlays:**
+  * **Only normal Overlays:**
      * Generate a zip and name it **ThemeName_General.zip**
      * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
      * Example: HeX_General.zip
