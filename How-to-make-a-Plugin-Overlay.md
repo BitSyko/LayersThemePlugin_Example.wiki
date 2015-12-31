@@ -97,5 +97,5 @@
 
 ###Encountered any problems?
 
-* Have a look at the often encountered problems part of this wiki
+* Have a look at the [often encountered problems](https://github.com/BitSyko/LayersThemePlugin_Example/wiki/Often-Encountered-problems) part of this wiki
 * message me on Hangouts and i will try to help you
