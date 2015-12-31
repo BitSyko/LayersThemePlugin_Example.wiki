@@ -43,7 +43,7 @@
 * Open the drawable folder of the project in a file explorer. Its located under: app\src\main\res\drawable-xxhdpi
 * Change the following images to the ones you want to use in your plugin: 
   * **heroimage.png**:
-    *  An image displayed at the top of your themes page (dimensions should be about 1598*1052)
+    *  An image displayed at the top of your themes page (dimensions should be about 1598*1052)<br/>
 ![alt Tag](https://cloud.githubusercontent.com/assets/10466533/8214333/cbb509ba-1528-11e5-9d4c-1e6a6514a474.png) <br/> <br/>
   * **icon:** 
     * An icon displayed in the overlay chooser of the Layers Manager
