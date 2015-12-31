@@ -91,11 +91,11 @@
 
 * **2. Change package Name in the build.gradle file**
   * Open the build.gradle file
-  * change the **applicationId** according to your package name (line 8.)
+  * Change the **applicationId** according to your package name (line 8.)
 
 ### You are ready. Build and sign your project
 
 ###Encountered any problems?
 
 * Have a look at the [often encountered problems](https://github.com/BitSyko/LayersThemePlugin_Example/wiki/Often-Encountered-problems) part of this wiki
-* message me on Hangouts and i will try to help you
+* Message me on Hangouts and I will try to help you
