@@ -8,7 +8,7 @@
 * Because it´s cool!
 
 
-### II: How to make your theme compatibel:
+### II: How to make your theme compatible:
 
 * Download the example project from: https://github.com/LayersManager/LayersThemePlugin_Example
 * Follow the Tutorial to integrate your theme
