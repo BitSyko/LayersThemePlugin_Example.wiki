@@ -1,4 +1,4 @@
-## Make a Plugin Overlay: Plugin Version 1.1 (22.07.15)
+## Make a Plugin Overlay: Plugin Version 3.0 (09.02.16)
 
 ### Get Android Studio
 * Download Android Studio and the Android SDK from: https://developer.android.com/sdk/index.html
