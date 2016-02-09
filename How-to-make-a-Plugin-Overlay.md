@@ -7,10 +7,7 @@
 * Download the latest example Project from: https://github.com/BitSyko/LayersThemePlugin_Example/releases
 * Open Android Studio, click one File, import project. Select the downloaded project.
 
-### Changes to the Android Manifest
-* Inside Android Studio find the **AndroidManifest.xml** file and Open it.
-* Inside the Android Manifest have a look for the **android:sharedUserId="android.uid.ExampleUi"** line (should be **line 6.**)
-* **Remove** the **"ExampleUi"** and **change** it to your **themes Name** (I will use my theme (HeX) as an example: android:sharedUserId="android.uid.HeX"
+
 
 ### String Changes
 * Navigate to the **strings.xml** file which is located at **app/values/strings.xml**
@@ -26,18 +23,6 @@
      * Example: HeX - simple but beautiful<br/><br/>
   * **Theme Changelog:**
      * A short summary of whats new since the last update.<br/><br/>
-  * **NormalOverlayNames:**
-     * Names of the apps overlayed by a normal Overlay. 
-     * Normal Overlays are the Overlays which are only available in one color. 
-     * KEEP EMPTY IF YOU DONT HAVE ANY NORMAL OVERLAYS<br/><br/>
-  * **StyleSpecificOverlayNames:** OPTIONAL
-     * Names of apps overlayed by overlays available in different Styles 
-     * Style specific Overlays are Overlays which are available in for example different colors or different Styles
-     * KEEP EMPTY IF YOU DONT HAVE ANY STYLE SPECIFIC OVERLAYS<br/><br/>
-  * **Styles:** OPTIONAL
-     * Styles available for the stylespecific Overlays
-     * For example different colors
-     * KEEP EMPTY IF YOU DONT HAVE ANY STYLE SPECIFIC OVERLAYS<br/><br/>
 
 ### Add Images to the App
 * Open the drawable folder of the project in a file explorer. Its located under: app\src\main\res\drawable-xxhdpi
@@ -48,32 +33,27 @@
   * **icon:** 
     * An icon displayed in the overlay chooser of the Layers Manager
 ![alt tag](https://cloud.githubusercontent.com/assets/10466533/8214403/435d392e-1529-11e5-8c83-fb111d3a9fe5.png) <br/> <br/>
-  * **screenshot1,2,3:**
-    * Screenshots visible on your themes installation page (height about 750px)
+  * **screenshots:**
+    * Screenshots visible on your themes installation page (height about 750px), use as much as you want, name them like screenshot1, screenshot2, screenshot3,....
 ![alt tag](https://cloud.githubusercontent.com/assets/10466533/8214474/ce3e376e-1529-11e5-856a-35061c15e069.png) <br/> <br/>
 
 ### Name your Overlay apk´s and Zips
-* In a file explorer open the location where you have to put the Overlays: **app\src\main\assets\Files**
-* **How to name the apk´s:**
-  * ThemeName_OverlayedAppNameWithoutSpaces.apk
-    * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
-    * OverlayedAppNameWithoutSpaces: The app Overlayed by the Overlay, without spaces (it has to be somewhere defined in the strings.xml file too)
-    * Example: HeX_PlayStore.apk
+* How to name the Overlay apk´s:
+    ThemeName_OverlayName.apk (ThemeName: Name of the theme as defined in the strings.xml, OverlayName: Name of the Overlay (Use _ instead of spaces)
 
-* **How to name the zip´s**
-  * **Only normal Overlays:**
-     * Generate a zip and name it **ThemeName_General.zip**
-     * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
-     * Example: HeX_General.zip
-     * put the Overlay apk´s inside it
-  * **Only style specific Overlays:**
-     * Generate multiple zips named like **ThemeName_Style.zip**.
-     * ThemeName: The same as the themename you put in the string.xml file (but without spaces). If it isnt the same as in strings.xml the Plugin won´t work.
-     * Style: One of the styles defined in the strings.xml
-     * Example: HeX_Green.zip, HeX_Transparent.zip,...
-     * put the Overlays in the respective zip file.
-  * **Normal and Style Specific Overlays:**
-     * Generate a zip named **ThemeName_General.zip** and a **ThemeName_Style.zip** for each Style mentioned in the strings.xml
+Choose how you want to "order" your theme.
+*There are 3 possibilities of how to display your Overlay(s)
+ a) General Overlays category:
+     a) Normally in a list, only one style/color per Overlay --> Copy all Overlays in a zip called ThemeName_General.zip
+     b) Add a style/color picker to a single Overlay  --> Create a folder for each color/style you want to use for the Overlay, put the matching Overlay in that folder. Copy the folder into a zip named ThemeName_OverlayName.zip
+
+b) Stile specific Overlays Category
+     a) Add a style/color picker which applies to all Overlays in that category ---> Put all Overlays into zip´s called ThemeName_Style/Color.zip
+
+
+###Move your zips to the right folder
+* In a file explorer open the location where you have to put the Overlays: **app\src\main\assets\Files**
+* Copy the zips to that folder
 
 ### Change the package Name of your Project
 
