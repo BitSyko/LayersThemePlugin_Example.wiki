@@ -1,6 +1,6 @@
 ### Overlay apk´s naming
 
-**ThemeName_OverlayName.apk** <br/>
+**ThemeName_OverlayName.apk** <br/><br/>
 ---> ThemeName: Name of the theme as defined in the strings.xml
 ---> OverlayName: Name of the Overlay (Use _ instead of spaces)
 
